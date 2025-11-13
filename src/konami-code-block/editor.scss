@@ -1,0 +1,52 @@
+/**
+ * The following styles get applied inside the editor only.
+ */
+
+.wp-block-konami-konami-code-block {
+	// Visual feedback when initial content is disabled
+	&.initial-content-disabled {
+		.konami-initial-slot {
+			opacity: 0.4;
+			position: relative;
+
+			&::after {
+				content: '(Hidden on frontend)';
+				display: block;
+				font-size: 12px;
+				font-style: italic;
+				color: #757575;
+				margin-top: 8px;
+			}
+		}
+	}
+
+	// Label the slots in the editor for clarity
+	.konami-initial-slot,
+	.konami-revealed-slot {
+		position: relative;
+		margin: 16px 0;
+
+		&::before {
+			content: '';
+			display: block;
+			font-size: 11px;
+			font-weight: 600;
+			text-transform: uppercase;
+			letter-spacing: 0.5px;
+			color: #1e1e1e;
+			margin-bottom: 8px;
+			padding: 4px 8px;
+			background: #f0f0f0;
+			border-radius: 2px;
+			width: fit-content;
+		}
+	}
+
+	.konami-initial-slot::before {
+		content: 'Initial Content';
+	}
+
+	.konami-revealed-slot::before {
+		content: 'Revealed Content';
+	}
+}

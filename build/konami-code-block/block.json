@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "konami/konami-code-block",
+  "version": "0.1.0",
+  "title": "Konami Code",
+  "category": "widgets",
+  "icon": "lock",
+  "description": "Reveal hidden content when the Konami code is entered.",
+  "keywords": [
+    "konami",
+    "secret",
+    "easter egg",
+    "reveal",
+    "hidden"
+  ],
+  "example": {},
+  "attributes": {
+    "hasInitialContent": {
+      "type": "boolean",
+      "default": false
+    },
+    "customCode": {
+      "type": "array",
+      "default": []
+    },
+    "timeout": {
+      "type": "number",
+      "default": 2000
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true
+  },
+  "textdomain": "konami-code-block",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "viewScript": [
+    "file:./view.js",
+    "konami-reveal-component"
+  ]
+}

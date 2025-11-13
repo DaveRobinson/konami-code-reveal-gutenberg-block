@@ -1,0 +1,1 @@
+console.log("Hello World! (from konami-konami-code-block block)");
